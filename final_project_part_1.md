@@ -15,19 +15,19 @@ My call to action would be for students to make an effort to reduce their own fo
 
 **Source of Food Waste** 
 
-<img src="SourceOfFoodWaste.png" width="400"/>
+<img src="SourceOfFoodWaste_draft.png" width="400"/>
 
 Data Source: https://refed.org/downloads/refed-us-food-waste-report-2025.pdf
 
 **Us Food Supply**
 
-<img src="USFoodSupply.png" width="400"/>
+<img src="USFoodSupply_draft.png" width="400"/>
 
 Data Source: https://refed.org/downloads/refed-us-food-waste-report-2025.pdf
 
 **Compost Map Pittsburgh**
 
-<img src="CompostMapPittsburgh.png" width="400"/>
+<img src="CompostMapPittsburgh_draft.png" width="400"/>
 
 Data Source: https://data.wprdc.org/dataset/grow-pittsburgh-food-gardens/resource/dbdfcb3e-8fa5-4468-9b05-f69562798f7a
 
