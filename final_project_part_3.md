@@ -30,11 +30,16 @@ I gathered data from a Pittsburgh food waste case study, the City of Pittsburgh,
 
 To gather feedback, I asked interview participants the following questions:
 
-1. Which visualizations are the most useful?
-2. Which visualizations are confusing?
-3. Between source reduction, food donation, and composting, what concepts remain unclear or require additional information?
-4. Was the flow of the story easy to follow? What would make it more helpful?
-5. What is the primary message or takeaway you gained from this report?
+1. Which visualizations were the most effective or useful?
+2. Which visualizations were confusing or difficult to interpret?
+3. Was the overall story easy to follow?
+4. Were there sections where you wanted more explanation or context?
+5. What new information did you learn from this project?
+6. What additional information would you like to see included?
+7. How relevant does this content feel to CMU students?
+8. What resources or information would be most valuable for students trying to reduce food waste?
+9. What is the main message or takeaway you gained from this story?
+10. Did the project motivate you to change any behaviors related to food waste? Why or why not?
 
 Feedback from my first three interviews (described in Part 2) emphasized the need to:
 
