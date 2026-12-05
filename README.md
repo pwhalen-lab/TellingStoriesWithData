@@ -23,6 +23,3 @@ Some of my career goals are to focus on social and education policy, addressing 
 ## References
 _I used Telling Stories with Data Template to help build this page._
 
-## AI acknowledgements
-_I did not use AI for this assignment._
-
