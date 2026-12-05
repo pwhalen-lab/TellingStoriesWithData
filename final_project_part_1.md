@@ -173,5 +173,6 @@ Specifically, I plan to use the report to:
 
 The report also includes information on food waste reduction trends and progress over time, which may help communicate that meaningful change is possible when communities and individuals take action.
 
-
+## AI Acknowledgement
+I created the page first, and then used Copilot to help format headers & layout.
 
