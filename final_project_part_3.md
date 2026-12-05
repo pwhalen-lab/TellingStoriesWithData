@@ -1,3 +1,5 @@
+| [home page](https://pwhalen-lab.github.io/TellingStoriesWithData/) | [final project I](final_project_part_1.md) | [final project II](final_project_part_2.md) | [final project III](final_project_part_3.md) |
+
 # Final Project Part 3
 
 ## Intro: 
@@ -19,35 +21,45 @@ The feedback from my first three interviews (described in Part two), emphasized 
 
 When building out the visualizations in Tableau, did the following changes:
 
-**Part 1 visual: Source of Food Waste in US.png**
-	Changed to Pittsburgh specific data to be more relevant for audience
-	Changed title to be “Contributor to Food Waste in Pittsburgh
-	Highlighted residential sector and colleges in bright orange to bring target audiences attention there.
-So the result looked like:
+**Part 1 visual: Source of Food Waste in US**
+<img src="SourceOfFoodWaste_draft.png" width="400"/>
+->	Changed to Pittsburgh specific data to be more relevant for audience
+-> Changed title to be “Contributor to Food Waste in Pittsburgh
+->	Highlighted residential sector and colleges in bright orange to bring target audiences attention there.
+Result of Changes:
+ [Food Waste Contributors](FoodWasteContributors.md)
 
 **Part 1 visual: US Food Supply**
-	Changed title to 1/3 of US Food Supply Goes to Waste
-	Changed from Pie Chart to Tree Map (this allowed me to label the data more easily, so that the breakdown could be clearer to audience members)
-	Changed colors to fit the color scheme of the shorthand page
-	Made the area I wanted people to focus on darker green, and a light shade of green for the area they were comparing it to. Before I had the “put to use” section in gray, but I wanted the audience to understand both sections of the comparison, so I thought it should have a color other than gray. 
-The result looked like:
+<img src="USFoodSupply_draft.png" width="400"/>
+-> Changed title to 1/3 of US Food Supply Goes to Waste
+-> Changed from Pie Chart to Tree Map (this allowed me to label the data more easily, so that the breakdown could be clearer to audience members)
+-> Changed colors to fit the color scheme of the shorthand page
+->	Made the area I wanted people to focus on darker green, and a light shade of green for the area they were comparing it to. Before I had the “put to use” section in gray, but I wanted the audience to understand both sections of the comparison, so I thought it should have a color other than gray. 
+Result of Changes:
+ [Food Supply Waste](FoodSupplyWaste.md) 
 
 **Part 1 visual: Pittsburgh Composting Drop Off Sites**
-	Changed title to “Free Compost Drop Off sites for CMU Students”
-	When you hover over the data, it allows you to see dates and times that the farmers markets are operating.
-	There were less compost drop off sites than I had originally imagined. So I didn’t know if the map was going to be the most useful. But through my interviews I got a lot of positive feedback, so I decided to keep it. 
+<img src="CompostMapPittsburgh_draft.png" width="400"/>
+->	Changed title to “Free Compost Drop Off sites for CMU Students”
+-> When you hover over the data, it allows you to see dates and times that the farmers markets are operating.
+-> There were less compost drop off sites than I had originally imagined. So I didn’t know if the map was going to be the most useful. But through my interviews I got a lot of positive feedback, so I decided to keep it. 
+Result of Changes:
+[Compost Drop Off Map](CompostDropOffMap.md) 
  
 **Part 1 visual: Food Recovery Hierarchy Draft**
-	Changed title from “Food Recovery Hierarchy” to “Solutions to Food Waste” with the subtitle “Most Preferred to Least.”
-	Changed the size of the bars for each category. Before they were ranked from 1-6, so the best solution had the smallest bar which is counterintuitive when glancing quickly at a visual. I made it so the first place had the highest value (100) and then descended from there. 
-	Added graduated colors to the bars to also help audience understand what was the “best” solution 
+<img src="FoodRecoveryHierarchy_draft.png" width="400"/>
+-> Changed title from “Food Recovery Hierarchy” to “Solutions to Food Waste” with the subtitle “Most Preferred to Least.”
+-> Changed the size of the bars for each category. Before they were ranked from 1-6, so the best solution had the smallest bar which is counterintuitive when glancing quickly at a visual. I made it so the first place had the highest value (100) and then descended from there. 
+->	Added graduated colors to the bars to also help audience understand what was the “best” solution 
+Result of Changes:
+ [Solutions to Food Waste](FoodRecoveryHierarchy.md) 
 
 One of my interviewees did not know what composting was. This guided my decisions around including a section on what composting is and how to do it. I created an infographic “CMU Campus: What to Compost” This is a list of things specific to what you can compost on campus. I also included a link to the EPA’s guideline to composting for more information. 
 
 To address the notes in my interviews about adding more information specific to CMU students, I went around campus to take pictures of compost bins near Hamburg. This was to help guide anyone who maybe hasn’t noticed these bins before. Unfortunately, I was not able to find a compost bin in Hamburg. 
 
 Another piece of feedback I got from my interview was that they wanted to know more about the impacts of food waste. The EPA had a useful source on this, where they gave different measures of what food waste in the U.S. is equivalent to. I decided to create a dashboard visualization to highlight their measurements.   
-*insert pic*
+<img src="WhattoCompost.png" width="400"/>
 
 ## Methods
 For methods, I built most of these in Tableau. I used Claude for the Impact of Food Waste dashboard. For the infographic, I got most of the icons from the noun project and added them to a word document to build the rest. 
