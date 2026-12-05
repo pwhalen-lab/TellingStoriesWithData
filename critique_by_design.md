@@ -1,3 +1,5 @@
+| [home page](https://pwhalen-lab.github.io/TellingStoriesWithData/) |
+
 **Critique by Design**
 
 **Design Selection:**
