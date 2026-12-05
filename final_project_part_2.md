@@ -148,3 +148,5 @@ The interviews revealed two major themes:
 
 The next iteration of the project will focus on improving clarity, increasing campus relevance, and providing practical guidance that empowers students to reduce food waste in their daily lives.
 
+## AI Acknowledgement
+I used Copilot to help format headers & layout.
