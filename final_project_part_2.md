@@ -36,19 +36,16 @@ During each interview, I provided an overview of the project before walking part
 
 1. Which visualizations were the most effective or useful?
 2. Which visualizations were confusing or difficult to interpret?
-3. Were any titles, labels, or graphics unclear?
 
 #### Storytelling and Flow
 
 4. Was the overall story easy to follow?
-5. Did the information feel organized in a logical sequence?
-6. Were there sections where you wanted more explanation or context?
+5. Were there sections where you wanted more explanation or context?
 
 #### Content and Understanding
 
-7. What new information did you learn from this project?
-8. Were there any concepts that remained unclear after reviewing the story?
-9. What additional information would you like to see included?
+6. What new information did you learn from this project?
+7. What additional information would you like to see included?
 
 #### Audience Relevance
 
