@@ -1,23 +1,150 @@
 | [home page](https://pwhalen-lab.github.io/TellingStoriesWithData/) | [final project I](final_project_part_1.md) | [final project II](final_project_part_2.md) | [final project III](final_project_part_3.md) |
 
-# Part 2 Final Project
+# Part 2: User Research and Project Refinement
 
-# Draft of my Story: 
-Here is a link to my shorthand page! 
+## Draft Story
 
-https://carnegiemellon.shorthandstories.com/2bf95e0b-013f-4034-8db3-9e2cc3a402b5/index.html
+View my Shorthand project here:
 
+**[Reducing Food Waste in Pittsburgh](https://carnegiemellon.shorthandstories.com/2bf95e0b-013f-4034-8db3-9e2cc3a402b5/index.html)**
 
-# User Research and Interviews 
-After developing a first draft of my final project idea, I shared my draft with three different individuals. Since my target audience for my project are CMU students, I chose to interview three current students (MISM, MSPPM-DA, and MAM). I wanted different perspectives, so two of the students I interviewed are part of the Telling Stories with Data class, in two different graduate programs. The other student I interviewed is not part of the class, but I thought this was an important perspective because they are still part of my target audience and have potentially learned different skills when it comes to data visualizations. 
+---
 
-My script asked questions that gave me insight into what worked well, what didn’t work, what made them curious, what they wanted to see more of, and what left them confused or unclear. I started by giving them an overview of the project, and then shared the draft visuals as I went through the key pieces of information. Afterwards, I asked them the questions above.
+## User Research and Interviews
 
-The first conversation I had, I started to describe the overview of my project. Before even showing my visuals, Student 1, MISM, quickly asked the question “what is compost?.” This was something that surprised me, because I had been operating as if my audience already had a baseline understanding of food waste and food waste reduction strategies. This helped me to understand that my audience could benefit from a short explanation of these things, and when providing them with tips & tricks, I need to make sure to clearly break down how to compost, what someone can and cannot compost, where to find these resources, etc..
+After developing the first draft of my final project, I conducted interviews with three Carnegie Mellon University students to gather feedback. Since CMU students are the primary target audience for this project, I selected participants from different graduate programs:
 
-Student 2, MSPPM-DA, said the second data visualization I included needed to be more descriptive because it left them confused. They mentioned I should emphasize that the surplus is how much food is wasted, so the audience doesn’t need to do that work themselves. They also gave suggestions around my map idea, saying it would be helpful to label the different points on the map, and specifically highlight where CMU is, and what drop off points are close to campus. I appreciated this feedback because it reminded me that the story isn’t just for the audience, but the visualizations should be created with this audience in mind. What is most useful for them?
+- **Student 1:** Master of Information Systems Management (MISM)
+- **Student 2:** Master of Science in Public Policy and Management – Data Analytics (MSPPM-DA)
+- **Student 3:** Master of Arts Management (MAM)
 
-In my third conversation, Student 3, MAM, gave positive feedback around my first visualization, but was curious why I was using data from 2023 instead of the most current. While this was because I am using data from a recent case study in Pittsburgh, it was a good reminder to double check that I am using the most up to date data I can find. I will potentially include an explanation of why that is the data I am using. This person also gave positive feedback around the idea of including pictures from compost sites on campus. They were really interested in how composting looks on campus and since CMU students are my desired audience, I believe incorporating data specific to CMU if I can find it will be the most useful. 
+I intentionally sought a variety of perspectives. Two participants were enrolled in the *Telling Stories with Data* course through different graduate programs, while the third participant was not enrolled in the course. This provided feedback from individuals with varying levels of experience interpreting data visualizations and storytelling techniques.
 
-As earlier mentioned, the changes I plan to make on the next iteration of the project are to include more detail in the data visualizations to ensure it’s less work on the audience to interpret the visuals. For example, in the second data visualization, I will make it clear that food surplus means food waste. I will also make the story, and the visuals more specific to CMU. This may look like highlighting CMU campus on the map, and identifying compost sites specific to campus. If I can find data specific to CMU composting practices, I will include that. I will also confirm the most up to date information on food waste, and if I choose to keep 2023, I will add an explanation of why that data is being used. I will also include a description of what composting is, and how to do it. 
+During each interview, I provided an overview of the project before walking participants through the draft visuals and key findings. Afterward, I asked a series of questions designed to identify what worked well, what was unclear, and where additional information might be needed.
+
+---
+
+## Interview Protocol
+
+### Project Introduction
+
+> This project explores food waste in Pittsburgh and highlights actions that Pittsburgh residents, particularly CMU students, can take to reduce food waste through source reduction, food donation, and composting. As you review the visuals and story, I am interested in understanding what information is clear, what is confusing, and what additional context would be useful.
+
+### Interview Questions
+
+#### Visualization Clarity
+
+1. Which visualizations were the most effective or useful?
+2. Which visualizations were confusing or difficult to interpret?
+3. Were any titles, labels, or graphics unclear?
+
+#### Storytelling and Flow
+
+4. Was the overall story easy to follow?
+5. Did the information feel organized in a logical sequence?
+6. Were there sections where you wanted more explanation or context?
+
+#### Content and Understanding
+
+7. What new information did you learn from this project?
+8. Were there any concepts that remained unclear after reviewing the story?
+9. What additional information would you like to see included?
+
+#### Audience Relevance
+
+10. How relevant does this content feel to CMU students?
+11. What resources or information would be most valuable for students trying to reduce food waste?
+
+#### Key Takeaways
+
+12. What is the main message or takeaway you gained from this story?
+13. Did the project motivate you to change any behaviors related to food waste? Why or why not?
+
+---
+
+## Interview Findings
+
+### Student 1 (MISM)
+
+During the first interview, I began by introducing the project before showing any visuals. Almost immediately, the student asked, **"What is compost?"**
+
+This question surprised me because I had assumed my audience would have a basic understanding of food waste and food waste reduction strategies. The interaction highlighted an important gap in audience knowledge and reminded me that I could not assume prior familiarity with composting.
+
+As a result, I recognized the need to:
+
+- Include a brief explanation of composting.
+- Explain why composting matters.
+- Provide clear guidance on what can and cannot be composted.
+- Identify where students can access composting resources on campus and in Pittsburgh.
+
+This feedback reinforced the importance of building foundational knowledge before presenting more advanced information.
+
+---
+
+### Student 2 (MSPPM-DA)
+
+The second participant focused primarily on the clarity of the visualizations.
+
+They noted that my visualization about food surplus required more explanation because it was not immediately clear that the surplus represented food waste. They recommended emphasizing this relationship directly so that viewers would not need to interpret the meaning themselves.
+
+The participant also provided recommendations for the compost map, including:
+
+- Labeling important locations on the map.
+- Clearly identifying Carnegie Mellon University's location.
+- Highlighting compost drop-off sites near campus.
+
+This feedback reminded me that visualizations should not simply display information; they should be designed around the specific needs of the audience. For CMU students, proximity and accessibility are key considerations.
+
+---
+
+### Student 3 (MAM)
+
+The third participant responded positively to the first visualization but questioned why I was using data from 2023 rather than more recent data.
+
+Although the data came from a recent Pittsburgh-focused case study, the feedback served as a useful reminder to verify that I am using the most current data available. If older data remains the best source, I plan to explain why it was selected.
+
+This participant also expressed strong interest in the idea of including photographs of composting locations on campus. They wanted to better understand what composting looks like in practice and where students can participate.
+
+Because CMU students are the intended audience, I believe incorporating campus-specific examples and resources will make the project more actionable and relevant.
+
+---
+
+## Planned Revisions
+
+Based on the interview feedback, I plan to make several improvements in the next iteration of the project.
+
+### Improve Visualization Clarity
+
+- Add more descriptive titles and annotations.
+- Clearly explain that "food surplus" refers to food that ultimately becomes waste.
+- Reduce the amount of interpretation required by the audience.
+
+### Increase CMU-Specific Content
+
+- Highlight CMU's location on the composting map.
+- Identify compost drop-off locations that are accessible to students.
+- Include campus photographs where appropriate.
+- Incorporate CMU-specific food waste or composting data if available.
+
+### Improve Data Transparency
+
+- Verify that all data sources are the most current available.
+- Explain why specific datasets were selected, particularly if they are not the most recent.
+
+### Expand Educational Content
+
+- Define composting and explain its role in reducing food waste.
+- Provide practical guidance on how students can compost.
+- Include information about what can and cannot be composted.
+
+---
+
+## Key Takeaways
+
+The interviews revealed two major themes:
+
+1. Audience members may have less prior knowledge about composting than expected, making foundational explanations essential.
+2. CMU students want information that is immediately relevant and actionable, particularly resources and opportunities available on or near campus.
+
+The next iteration of the project will focus on improving clarity, increasing campus relevance, and providing practical guidance that empowers students to reduce food waste in their daily lives.
 
