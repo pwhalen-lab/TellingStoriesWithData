@@ -109,3 +109,14 @@ The target audience is Pittsburgh residents, and more specifically CMU students.
 
 ## Call to Action
 My call to action is for my target audience to make efforts to reduce their food waste before it starts, donate leftover food when they can, and make a habit of composting. 
+
+## References
+412 Food Rescue. (2024). 2024 Impact Report. https://412foodrescue.org/wp-content/uploads/2025/05/2024-Impact-Report-412-Food-Rescue.pdf
+City of Pittsburgh. (2026). Farmers Market Overview. https://www.pittsburghpa.gov/Recreation-Events/Special-Events/Farmers-Markets
+City of Pittsburgh. (2025). Food Waste. https://www.pittsburghpa.gov/Business-Development/City-Planning/Sustainability/Food-Planning/Food-Waste
+U.S. Environmental Protection Agency. (2025). Prevent wasted food through source reduction. https://www.epa.gov/sustainable-management-food/prevent-wasted-food-through-source-reduction
+Environmental Protection Agency. (2026). Benefits of Using Compost. https://www.epa.gov/sustainable-management-food/benefits-using-compost
+Natural Resource Defense Council (2025). Food Waste & Rescue Potential in Pittsburgh. 14929_food_matters_calculator_summary_pittsburgh_1.pdf
+Pennsylvania Resources Council. (2025). SoilMillPGH Case Study Report. public-soilmillpgh_case_study_final_4_16_2025.pdf
+ReFED (2025). From Surplus to Solutions. US Food Waste Report. Refed-us-food-waste-report-2025.pdf 
+
