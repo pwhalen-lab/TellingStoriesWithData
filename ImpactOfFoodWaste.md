@@ -1,3 +1,5 @@
+| [home page](https://pwhalen-lab.github.io/TellingStoriesWithData/) | [final project I](final_project_part_1.md) | [final project II](final_project_part_2.md) | [final project III](final_project_part_3.md) |
+
 ## Environmental Impacts of U.S. Food Waste
 
 | Impact | Annual Cost |
