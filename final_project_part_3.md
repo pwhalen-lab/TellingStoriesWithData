@@ -2,113 +2,157 @@
 
 # Final Project Part 3
 
-Check out my final report here! 
-[Reducing Food Waste in Pittsburgh](https://carnegiemellon.shorthandstories.com/2bf95e0b-013f-4034-8db3-9e2cc3a402b5/index.html)
+## Final Report
 
-## Intro: 
+View my final report here:
 
-My final report on shorthand stayed pretty true to what I originally envisioned for this project. Throughout all parts, I wanted to explore food waste data, and food waste reduction efforts specific to Pittsburgh. I was curious to see what resources are out there to help the everyday Pittsburgh resident, and then more specifically a CMU student, reduce their food waste.
+**[Reducing Food Waste in Pittsburgh](https://carnegiemellon.shorthandstories.com/2bf95e0b-013f-4034-8db3-9e2cc3a402b5/index.html)**
 
-## Data and Stats
+---
 
-These started off straightforward. In Part One, I made a sketch of Sources of Food Waste, Amount of Food Surplus, and a Compost Map of Pittsburgh. I collected data from a case study in Pittsburgh, as well as the City of Pittsburgh website, and other sources like the Natural Resource Defense Council, that all ended up being useful for my project. 
+## Project Overview
 
-**For interview questions I asked:**
+My final Shorthand report remained very close to my original vision for this project. Throughout all three parts, I focused on exploring food waste data and food waste reduction efforts in Pittsburgh. I wanted to better understand the resources available to help Pittsburgh residents, and more specifically Carnegie Mellon University students, reduce food waste.
 
-1.	Which visualizations are the most useful? 
-2.	Which visualizations are confusing? 
-3.	Between source reduction, food donation, and composting, which are you still confused about or need information on? 
-4.	Was the flow of the story easy to follow along? What would make it more helpful? 
-5.	What is the main message or takeaway you get from this? 
+---
 
+## Data, Visualization Development, and Feedback
 
-The feedback from my first three interviews (described in Part two), emphasized my need to improve the clarity of these visuals like making titles specific, explaining data sources, and making more of the story of “what to do about food waste” more specific to CMU students. 
+The data collection process began with three initial visual concepts:
 
-When building out the visualizations in Tableau, did the following changes:
+- Sources of Food Waste
+- Amount of Food Surplus
+- Pittsburgh Composting Map
 
-**Part 1 visual: Source of Food Waste in US**
+I gathered data from a Pittsburgh food waste case study, the City of Pittsburgh, the Natural Resources Defense Council (NRDC), and several additional sources that ultimately contributed to the final project.
 
+### Interview Questions
+
+To gather feedback, I asked interview participants the following questions:
+
+1. Which visualizations are the most useful?
+2. Which visualizations are confusing?
+3. Between source reduction, food donation, and composting, what concepts remain unclear or require additional information?
+4. Was the flow of the story easy to follow? What would make it more helpful?
+5. What is the primary message or takeaway you gained from this report?
+
+Feedback from my first three interviews (described in Part 2) emphasized the need to:
+
+- Improve visualization clarity
+- Use more descriptive titles
+- Better explain data sources
+- Make the story more actionable for CMU students
+
+---
+
+## Visualization Revisions
+
+### Sources of Food Waste in the United States
 
 <img src="SourceOfFoodWaste_draft.png" width="400"/>
 
+#### Changes Made
 
-->	Changed to Pittsburgh specific data to be more relevant for audience
+- Replaced national data with Pittsburgh-specific data to increase relevance for the audience.
+- Changed the title to **"Contributors to Food Waste in Pittsburgh."**
+- Highlighted the residential sector and colleges in bright orange to draw attention to the target audiences.
 
--> Changed title to be “Contributor to Food Waste in Pittsburgh
+#### Final Visualization
 
-->	Highlighted residential sector and colleges in bright orange to bring target audiences attention there.
+[Food Waste Contributors](FoodWasteContributors.md)
 
-Result of Changes:
- [Food Waste Contributors](FoodWasteContributors.md)
+---
 
-**Part 1 visual: US Food Supply**
-
+### U.S. Food Supply
 
 <img src="USFoodSupply_draft.png" width="400"/>
 
+#### Changes Made
 
--> Changed title to 1/3 of US Food Supply Goes to Waste
+- Changed the title to **"1/3 of the U.S. Food Supply Goes to Waste."**
+- Replaced the pie chart with a treemap, allowing labels and comparisons to be displayed more clearly.
+- Updated colors to align with the overall Shorthand color scheme.
+- Used darker green to emphasize food waste and lighter green for the comparison category. Previously, the "put to use" section appeared gray, which reduced its visual importance.
 
--> Changed from Pie Chart to Tree Map (this allowed me to label the data more easily, so that the breakdown could be clearer to audience members)
+#### Final Visualization
 
--> Changed colors to fit the color scheme of the shorthand page
+[Food Supply Waste](FoodSupplyWaste.md)
 
-->	Made the area I wanted people to focus on darker green, and a light shade of green for the area they were comparing it to. Before I had the “put to use” section in gray, but I wanted the audience to understand both sections of the comparison, so I thought it should have a color other than gray. 
+---
 
-Result of Changes:
- [Food Supply Waste](FoodSupplyWaste.md) 
-
-**Part 1 visual: Pittsburgh Composting Drop Off Sites**
-
+### Pittsburgh Composting Drop-Off Sites
 
 <img src="CompostMapPittsburgh_draft.png" width="400"/>
 
+#### Changes Made
 
-->	Changed title to “Free Compost Drop Off sites for CMU Students”
+- Changed the title to **"Free Compost Drop-Off Sites for CMU Students."**
+- Added hover information displaying farmers market operating dates and times.
+- Initially considered removing the map due to the limited number of composting sites, but interview participants consistently found it useful, so I kept it in the final report.
 
--> When you hover over the data, it allows you to see dates and times that the farmers markets are operating.
+#### Final Visualization
 
--> There were less compost drop off sites than I had originally imagined. So I didn’t know if the map was going to be the most useful. But through my interviews I got a lot of positive feedback, so I decided to keep it. 
+[Compost Drop-Off Map](CompostDropOffMap.md)
 
-Result of Changes:
-[Compost Drop Off Map](CompostDropOffMap.md) 
- 
-**Part 1 visual: Food Recovery Hierarchy Draft**
+---
 
+### Food Recovery Hierarchy
 
 <img src="FoodRecoveryHierarchy_draft.png" width="400"/>
 
+#### Changes Made
 
--> Changed title from “Food Recovery Hierarchy” to “Solutions to Food Waste” with the subtitle “Most Preferred to Least.”
+- Renamed the visualization from **"Food Recovery Hierarchy"** to **"Solutions to Food Waste"** with the subtitle **"Most Preferred to Least Preferred."**
+- Redesigned the bar values so that the most effective solution appears largest rather than smallest. The original ranking system (1–6) was counterintuitive at first glance.
+- Added a graduated color scale to reinforce the hierarchy visually.
 
--> Changed the size of the bars for each category. Before they were ranked from 1-6, so the best solution had the smallest bar which is counterintuitive when glancing quickly at a visual. I made it so the first place had the highest value (100) and then descended from there. 
+#### Final Visualization
 
-->	Added graduated colors to the bars to also help audience understand what was the “best” solution 
+[Solutions to Food Waste](FoodRecoveryHierarchy.md)
 
-Result of Changes:
- [Solutions to Food Waste](FoodRecoveryHierarchy.md) 
+---
 
-One of my interviewees did not know what composting was. This guided my decisions around including a section on what composting is and how to do it. I created an infographic “CMU Campus: What to Compost” This is a list of things specific to what you can compost on campus. I also included a link to the EPA’s guideline to composting for more information. 
+## Additional Content Added Based on Feedback
+
+One interview participant was unfamiliar with composting. This feedback influenced my decision to include an educational section explaining what composting is and how to participate.
+
+To address this need, I created the infographic **"CMU Campus: What to Compost."** The infographic highlights items that can be composted on campus and includes a link to EPA composting guidelines for readers seeking additional information.
 
 <img src="WhattoCompost.png" width="400"/>
 
-To address the notes in my interviews about adding more information specific to CMU students, I went around campus to take pictures of compost bins near Hamburg. This was to help guide anyone who maybe hasn’t noticed these bins before. Unfortunately, I was not able to find a compost bin in Hamburg. 
+Interview participants also requested more content specifically relevant to CMU students. To address this feedback, I visited several locations on campus to photograph compost bins near Hamburg Hall. My goal was to help students identify composting opportunities they may have previously overlooked. Unfortunately, I was unable to locate a compost bin in Hamburg Hall.
 
-Another piece of feedback I got from my interview was that they wanted to know more about the impacts of food waste. The EPA had a useful source on this, where they gave different measures of what food waste in the U.S. is equivalent to. I decided to create a dashboard visualization to highlight their measurements.   
+Another common theme from interviews was a desire to better understand the impacts of food waste. The EPA provides several comparisons that illustrate the scale of food waste in the United States. I created a dashboard-style visualization to highlight these impacts and make them easier to understand.
 
 <img src="ImpactofFoodWaste.png" width="400"/>
 
+---
 
 ## Methods
 
-For methods, I built most of these in Tableau. I used Claude for the Impact of Food Waste dashboard. For the infographic, I got most of the icons from the noun project and added them to a word document to build the rest. 
+I created most visualizations using Tableau.
+
+For the **Impact of Food Waste** dashboard, I used Claude to assist with development. For the **CMU Campus: What to Compost** infographic, I sourced icons primarily from The Noun Project and assembled the final design in Microsoft Word.
+
+---
 
 ## Target Audience
 
-The target audience is Pittsburgh residents, and more specifically CMU students. That stayed true throughout the whole process. It was useful getting CMU student’s feedback through interviews to try and understand what was useful for them. 
+The primary audience for this project is Pittsburgh residents, with a particular focus on Carnegie Mellon University students.
+
+This focus remained consistent throughout the project. Interviewing CMU students was especially valuable because it helped me identify what information and resources were most useful to the intended audience.
+
+---
 
 ## Call to Action
-My call to action is for my target audience to make efforts to reduce their food waste before it starts, donate leftover food when they can, and make a habit of composting. 
+
+This project encourages Pittsburgh residents and CMU students to:
+
+1. Reduce food waste at its source by purchasing and preparing only what they need.
+2. Donate surplus food whenever possible.
+3. Incorporate composting into their daily routines to divert food waste from landfills.
+
+By taking these small but meaningful actions, individuals can help reduce environmental impacts and contribute to a more sustainable food system.
 
 ## References
 
