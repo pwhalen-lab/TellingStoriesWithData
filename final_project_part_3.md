@@ -172,3 +172,5 @@ Pennsylvania Resources Council. (2025). SoilMillPGH Case Study Report. public-so
 
 ReFED (2025). From Surplus to Solutions. US Food Waste Report. Refed-us-food-waste-report-2025.pdf 
 
+## AI Acknowledgement
+I used Copilot to help format headers & layout. I used Claude to create the dashboard visualization.
