@@ -2,6 +2,9 @@
 
 # Final Project Part 3
 
+Check out my final report here! 
+[Reducing Food Waste in Pittsburgh](https://carnegiemellon.shorthandstories.com/2bf95e0b-013f-4034-8db3-9e2cc3a402b5/index.html)
+
 ## Intro: 
 
 My final report on shorthand stayed pretty true to what I originally envisioned for this project. Throughout all parts, I wanted to explore food waste data, and food waste reduction efforts specific to Pittsburgh. I was curious to see what resources are out there to help the everyday Pittsburgh resident, and then more specifically a CMU student, reduce their food waste.
@@ -30,7 +33,9 @@ When building out the visualizations in Tableau, did the following changes:
 
 
 ->	Changed to Pittsburgh specific data to be more relevant for audience
+
 -> Changed title to be “Contributor to Food Waste in Pittsburgh
+
 ->	Highlighted residential sector and colleges in bright orange to bring target audiences attention there.
 
 Result of Changes:
@@ -43,8 +48,11 @@ Result of Changes:
 
 
 -> Changed title to 1/3 of US Food Supply Goes to Waste
+
 -> Changed from Pie Chart to Tree Map (this allowed me to label the data more easily, so that the breakdown could be clearer to audience members)
+
 -> Changed colors to fit the color scheme of the shorthand page
+
 ->	Made the area I wanted people to focus on darker green, and a light shade of green for the area they were comparing it to. Before I had the “put to use” section in gray, but I wanted the audience to understand both sections of the comparison, so I thought it should have a color other than gray. 
 
 Result of Changes:
@@ -57,7 +65,9 @@ Result of Changes:
 
 
 ->	Changed title to “Free Compost Drop Off sites for CMU Students”
+
 -> When you hover over the data, it allows you to see dates and times that the farmers markets are operating.
+
 -> There were less compost drop off sites than I had originally imagined. So I didn’t know if the map was going to be the most useful. But through my interviews I got a lot of positive feedback, so I decided to keep it. 
 
 Result of Changes:
@@ -70,7 +80,9 @@ Result of Changes:
 
 
 -> Changed title from “Food Recovery Hierarchy” to “Solutions to Food Waste” with the subtitle “Most Preferred to Least.”
+
 -> Changed the size of the bars for each category. Before they were ranked from 1-6, so the best solution had the smallest bar which is counterintuitive when glancing quickly at a visual. I made it so the first place had the highest value (100) and then descended from there. 
+
 ->	Added graduated colors to the bars to also help audience understand what was the “best” solution 
 
 Result of Changes:
