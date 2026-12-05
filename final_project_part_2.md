@@ -39,23 +39,23 @@ During each interview, I provided an overview of the project before walking part
 
 #### Storytelling and Flow
 
-4. Was the overall story easy to follow?
-5. Were there sections where you wanted more explanation or context?
+3. Was the overall story easy to follow?
+4. Were there sections where you wanted more explanation or context?
 
 #### Content and Understanding
 
-6. What new information did you learn from this project?
-7. What additional information would you like to see included?
+5. What new information did you learn from this project?
+6. What additional information would you like to see included?
 
 #### Audience Relevance
 
-10. How relevant does this content feel to CMU students?
-11. What resources or information would be most valuable for students trying to reduce food waste?
+7. How relevant does this content feel to CMU students?
+8. What resources or information would be most valuable for students trying to reduce food waste?
 
 #### Key Takeaways
 
-12. What is the main message or takeaway you gained from this story?
-13. Did the project motivate you to change any behaviors related to food waste? Why or why not?
+9. What is the main message or takeaway you gained from this story?
+10. Did the project motivate you to change any behaviors related to food waste? Why or why not?
 
 ---
 
